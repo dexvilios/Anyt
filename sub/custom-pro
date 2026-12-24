@@ -104,13 +104,11 @@ anytls://a7c5d30b-ce9b-4e34-b5cb-66f8308790ef@9qbdojsee.szf-1ebtukit4v5o-node.55
 anytls://a7c5d30b-ce9b-4e34-b5cb-66f8308790ef@1ug11njbe.szf-1ebtukit4v5o-node.552213.xyz:36104?sni=mk-house-ssl.552213.xyz&insecure=0&fp=chrome#%F0%9F%8F%B4%20UN%20Unknown%20%23318%20AT
 anytls://a7c5d30b-ce9b-4e34-b5cb-66f8308790ef@mmva5ab7e.szf-1ebtukit4v5o-node.552213.xyz:36104?sni=mk-house-ssl.552213.xyz&insecure=0&fp=chrome#%F0%9F%8F%B4%20UN%20Unknown%20%23319%20AT
 anytls://01a2471c-8430-7592-81d4-f7ae9bfa2a00@us010.fjolskylduoryggisverndar.com:443?insecure=1#%F0%9F%87%BA%F0%9F%87%B8%20US%20FranTech%20Soluti%20%2319%20AT
-anytls://01a2471c-8430-7592-81d4-f7ae9bfa2a00@us014.fjolskylduoryggisverndar.com:443?idle_session_check_interval=30s&idle_session_timeout=30s&min_idle_session=5&security=tls&sni=us014.fjolskylduoryggisverndar.com&allowInsecure=true#%F0%9F%87%BA%F0%9F%87%B8%20US%20FranTech%20Soluti%20%2330%20AT
+anytls://01a2471c-8430-7592-81d4-f7ae9bfa2a00@us014.fjolskylduoryggisverndar.com:443?idle_session_check_interval=30s&idle_session_timeout=30s&min_idle_session=5&security=tls&sni=us014.fjolskylduoryggisverndar.com&allowInsecure=true#%F0%9F%87%BA%F0%9F%87%B8%20US%20FranTech%20Soluti%20%2329%20AT
 anytls://dongtaiwang.com@ip5.934618.xyz:45550?sni=ip5.934618.xyz&insecure=1#%F0%9F%87%AB%F0%9F%87%B7%20FR%20Scaleway%20SAS%20%234%20AT
 anytls://dongtaiwang.com@ip5.934618.xyz:23550?idle_session_check_interval=30s&idle_session_timeout=30s&min_idle_session=5&security=tls&sni=ip5.934618.xyz&allowInsecure=true#%F0%9F%87%AB%F0%9F%87%B7%20FR%20Scaleway%20SAS%20%235%20AT
 anytls://01a2471c-8430-7592-81d4-f7ae9bfa2a00@de004.fjolskylduoryggisverndar.com:443?insecure=0#%F0%9F%87%A9%F0%9F%87%AA%20DE%20Massivegrid%20Ltd%20%237%20AT
 anytls://b1685d32-6be0-4274-9625-323109811173@noded16.gykisjdcth.top:10022?security=tls&sni=noded16.gykisjdcth.top&type=tcp&headerType=none&insecure=0#%F0%9F%87%A9%F0%9F%87%AA%20DE%20CNSERVERS%20%2358%20AT
-anytls://ba8ae6ca-a28d-422d-8887-251c132f6f6d@noded13.gykisjdcth.top:10022?sni=noded13.gykisjdcth.top&insecure=1#%F0%9F%87%A9%F0%9F%87%AA%20DE%20CNSERVERS%20%23129%20AT
-anytls://a490467c-f9cc-48a8-a70f-cee03377b971@noded10.gykisjdcth.top:10022?sni=noded10.gykisjdcth.top&insecure=1#%F0%9F%87%A9%F0%9F%87%AA%20DE%20CNSERVERS%20%23130%20AT
 anytls://2902c46c8493@ibsdsf.df6h451rh.xin:443?sni=docs.microsoft.com&insecure=1&fp=chrome#%F0%9F%87%AD%F0%9F%87%B0%20HK%20HKT%20Limited%20%231%20AT
 anytls://0324fbc29561@5641sdds.df6h451rh.xin:443?sni=images.ctfassets.net&insecure=1&fp=chrome#%F0%9F%87%AD%F0%9F%87%B0%20HK%20HKT%20Limited%20%232%20AT
 anytls://2902c46c8493@56481.df6h451rh.xin:443?sni=images.ctfassets.net&insecure=1&fp=chrome#%F0%9F%87%AD%F0%9F%87%B0%20HK%20HKT%20Limited%20%2344%20AT
@@ -119,7 +117,6 @@ anytls://2902c46c8493@er8u54dh.df6h451rh.xin:443?sni=er8u54dh.df6h451rh.xin&inse
 anytls://0324fbc29561@a54ge.df6h451rh.xin:443?sni=docs.microsoft.com&insecure=1&fp=chrome#%F0%9F%87%B9%F0%9F%87%BC%20TW%20Data%20Communicat%20%233%20AT
 anytls://0324fbc29561@sdf65h46wr.df6h451rh.xin:443?idle_session_check_interval=30s&idle_session_timeout=30s&min_idle_session=5&security=tls&sni=images.ctfassets.net&allowInsecure=true#%F0%9F%87%B9%F0%9F%87%BC%20TW%20Data%20Communicat%20%235%20AT
 anytls://0324fbc29561@mfjh645drfj1dr6j5.df6h451rh.xin:443?sni=px.ads.linkedin.com&insecure=1&fp=chrome#%F0%9F%87%B9%F0%9F%87%BC%20TW%20Data%20Communicat%20%237%20AT
-anytls://1aec6745-e793-4326-9b0a-486175a8adb8@taiji.lol:51299?insecure=1#%F0%9F%87%B9%F0%9F%87%BC%20TW%20Data%20Communicat%20%238%20AT
 anytls://a7c5d30b-ce9b-4e34-b5cb-66f8308790ef@numjt6m5e.kr-node.552213.xyz:10000?sni=kr-ssl.552213.xyz&insecure=0&fp=chrome#%F0%9F%87%B0%F0%9F%87%B7%20KR%20Amazon.com%20%231%20AT
 anytls://a7c5d30b-ce9b-4e34-b5cb-66f8308790ef@mr4hpkvpe.kr-node.552213.xyz:10000?sni=kr-ssl.552213.xyz&insecure=0&fp=chrome#%F0%9F%87%B0%F0%9F%87%B7%20KR%20Amazon.com%20%232%20AT
 anytls://a7c5d30b-ce9b-4e34-b5cb-66f8308790ef@406rww9me.kr-node.552213.xyz:10000?sni=kr-ssl.552213.xyz&insecure=0&fp=chrome#%F0%9F%87%B0%F0%9F%87%B7%20KR%20Amazon.com%20%233%20AT
