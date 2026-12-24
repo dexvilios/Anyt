@@ -21,7 +21,7 @@ CUSTOM_DC_FILE = "sub/custom-dc"
 CUSTOM_DC = ""
 # کشورهای انتخابی: کد دو حرفی، با خط تیره از هم جدا کن
 CUSTOM_CO_FILE = "sub/custom-co"
-CUSTOM_CO = "us-de-ir"
+CUSTOM_CO = ""
 # ترکیب دو فیلتر: هم دیتاسنتر انتخابی و هم کشور انتخابی
 CUSTOM_SUB_FILE = "sub/custom-sub"
 # پروتکل‌های انتخابی، همراه با CUSTOM_DC و CUSTOM_CO
