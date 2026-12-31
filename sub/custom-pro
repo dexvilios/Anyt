@@ -108,11 +108,11 @@ anytls://0324fbc29561@sdf65h46wr.df6h451rh.xin:443?idle_session_check_interval=3
 anytls://d83c2351-621c-461c-bf2b-d18c15e8f0c5@177.2.20.241:36779?sni=www.lamer.com&insecure=1&fp=random#%F0%9F%87%BA%F0%9F%87%B8%20US%20Prime%20Security%20%2315%20AT
 anytls://01a2471c-8430-7592-81d4-f7ae9bfa2a00@us010.fjolskylduoryggisverndar.com:443?idle_session_check_interval=30s&idle_session_timeout=30s&min_idle_session=5&security=tls&sni=us010.fjolskylduoryggisverndar.com&allowInsecure=true#%F0%9F%87%BA%F0%9F%87%B8%20US%20FranTech%20Soluti%20%2318%20AT
 anytls://01a2471c-8430-7592-81d4-f7ae9bfa2a00@us014.fjolskylduoryggisverndar.com:443?idle_session_check_interval=30s&idle_session_timeout=30s&min_idle_session=5&security=tls&sni=us014.fjolskylduoryggisverndar.com&allowInsecure=true#%F0%9F%87%BA%F0%9F%87%B8%20US%20FranTech%20Soluti%20%2319%20AT
-anytls://bd596c57-76fe-4da7-8832-4fa46c67d02d@jp-1.fzvip1.com:24150?sni=www.esteelauder.jp&insecure=1&fp=chrome#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Amazon.com%20%2313%20AT
-anytls://bd596c57-76fe-4da7-8832-4fa46c67d02d@jp-1.fzvip1.com:24160?sni=www.mihoyo.com&insecure=1&fp=chrome#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Amazon.com%20%2314%20AT
-anytls://bd596c57-76fe-4da7-8832-4fa46c67d02d@jp-1.fzvip1.com:24190?sni=www.mihoyo.com&insecure=1&fp=chrome#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Amazon.com%20%2315%20AT
-anytls://bd596c57-76fe-4da7-8832-4fa46c67d02d@hk-1.fzvip1.com:24200?sni=www.lamer.com.sg&insecure=1&fp=chrome#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Amazon.com%20%2316%20AT
-anytls://bd596c57-76fe-4da7-8832-4fa46c67d02d@hk-1.fzvip1.com:24211?sni=www.lamer.com.sg&insecure=1&fp=chrome#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Amazon.com%20%2317%20AT
+anytls://bd596c57-76fe-4da7-8832-4fa46c67d02d@jp-1.fzvip1.com:24150?sni=www.esteelauder.jp&insecure=1&fp=chrome#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Amazon.com%20%2314%20AT
+anytls://bd596c57-76fe-4da7-8832-4fa46c67d02d@jp-1.fzvip1.com:24160?sni=www.mihoyo.com&insecure=1&fp=chrome#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Amazon.com%20%2315%20AT
+anytls://bd596c57-76fe-4da7-8832-4fa46c67d02d@jp-1.fzvip1.com:24190?sni=www.mihoyo.com&insecure=1&fp=chrome#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Amazon.com%20%2316%20AT
+anytls://bd596c57-76fe-4da7-8832-4fa46c67d02d@hk-1.fzvip1.com:24200?sni=www.lamer.com.sg&insecure=1&fp=chrome#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Amazon.com%20%2317%20AT
+anytls://bd596c57-76fe-4da7-8832-4fa46c67d02d@hk-1.fzvip1.com:24211?sni=www.lamer.com.sg&insecure=1&fp=chrome#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Amazon.com%20%2318%20AT
 anytls://dongtaiwang.com@ip5.934618.xyz:23550?idle_session_check_interval=30s&idle_session_timeout=30s&min_idle_session=5&security=tls&sni=ip5.934618.xyz&allowInsecure=true#%F0%9F%87%AB%F0%9F%87%B7%20FR%20Scaleway%20SAS%20%237%20AT
 anytls://d14d034b-7f14-4050-84a5-6781e0852f50@usany01.anynew.world:31126?security=tls&sni=meta01.driftmara.com&fp=chrome&type=tcp&headerType=none&insecure=0#%F0%9F%87%AB%F0%9F%87%B7%20FR%20Kinet%20%2358%20AT
 anytls://d14d034b-7f14-4050-84a5-6781e0852f50@usany01.anynew.world:31125?security=tls&sni=meta01.driftmara.com&fp=chrome&type=tcp&headerType=none&insecure=0#%F0%9F%87%AB%F0%9F%87%B7%20FR%20Kinet%20%2359%20AT
