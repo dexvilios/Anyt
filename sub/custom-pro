@@ -119,10 +119,10 @@ anytls://01a2471c-8430-7592-81d4-f7ae9bfa2a00@us014.fjolskylduoryggisverndar.com
 anytls://bd596c57-76fe-4da7-8832-4fa46c67d02d@jp-1.fzvip1.com:24150?sni=www.esteelauder.jp&insecure=1&fp=chrome#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Amazon.com%20%2313%20AT
 anytls://bd596c57-76fe-4da7-8832-4fa46c67d02d@jp-1.fzvip1.com:24160?sni=www.mihoyo.com&insecure=1&fp=chrome#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Amazon.com%20%2314%20AT
 anytls://bd596c57-76fe-4da7-8832-4fa46c67d02d@jp-1.fzvip1.com:24190?sni=www.mihoyo.com&insecure=1&fp=chrome#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Amazon.com%20%2315%20AT
-anytls://ac57971f6903eabaf989b22d1b149c50@161.33.185.142:8444?sni=www.bing.com&insecure=1#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Oracle%20%2331%20AT
-anytls://d97d007d55ba3d5ce8184c626c036550@168.110.45.7:8444?sni=www.bing.com&insecure=1#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Oracle%20%2348%20AT
-anytls://bd596c57-76fe-4da7-8832-4fa46c67d02d@hk-1.fzvip1.com:24200?sni=www.lamer.com.sg&insecure=1&fp=chrome#%F0%9F%87%B8%F0%9F%87%AC%20SG%20Amazon.com%20%235%20AT
-anytls://bd596c57-76fe-4da7-8832-4fa46c67d02d@hk-1.fzvip1.com:24211?sni=www.lamer.com.sg&insecure=1&fp=chrome#%F0%9F%87%B8%F0%9F%87%AC%20SG%20Amazon.com%20%236%20AT
+anytls://bd596c57-76fe-4da7-8832-4fa46c67d02d@hk-1.fzvip1.com:24200?sni=www.lamer.com.sg&insecure=1&fp=chrome#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Amazon.com%20%2316%20AT
+anytls://bd596c57-76fe-4da7-8832-4fa46c67d02d@hk-1.fzvip1.com:24211?sni=www.lamer.com.sg&insecure=1&fp=chrome#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Amazon.com%20%2317%20AT
+anytls://ac57971f6903eabaf989b22d1b149c50@161.33.185.142:8444?sni=www.bing.com&insecure=1#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Oracle%20%2333%20AT
+anytls://d97d007d55ba3d5ce8184c626c036550@168.110.45.7:8444?sni=www.bing.com&insecure=1#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Oracle%20%2350%20AT
 anytls://dongtaiwang.com@ip5.934618.xyz:23550?idle_session_check_interval=30s&idle_session_timeout=30s&min_idle_session=5&security=tls&sni=ip5.934618.xyz&allowInsecure=true#%F0%9F%87%AB%F0%9F%87%B7%20FR%20Scaleway%20SAS%20%238%20AT
 anytls://d14d034b-7f14-4050-84a5-6781e0852f50@usany01.anynew.world:31126?security=tls&sni=meta01.driftmara.com&fp=chrome&type=tcp&headerType=none&insecure=0#%F0%9F%87%AB%F0%9F%87%B7%20FR%20Kinet%20%2359%20AT
 anytls://d14d034b-7f14-4050-84a5-6781e0852f50@usany01.anynew.world:31125?security=tls&sni=meta01.driftmara.com&fp=chrome&type=tcp&headerType=none&insecure=0#%F0%9F%87%AB%F0%9F%87%B7%20FR%20Kinet%20%2360%20AT
